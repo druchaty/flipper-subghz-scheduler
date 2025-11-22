@@ -1,0 +1,12 @@
+App(
+    appid="flipper_subghz_scheduler",
+    name="SubGHz Scheduler",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="auto_subghz_app_main",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_description="TODO",
+    fap_author="Mykola Driuchatyi",
+    fap_version="0.0.1",
+    requires=["gui"],
+)
